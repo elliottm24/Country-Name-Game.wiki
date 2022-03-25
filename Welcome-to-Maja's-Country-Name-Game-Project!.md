@@ -1,1 +1,0 @@
-This project was inspired by my awesome parents and a game we play. The player is given a letter and then has to enter the name of every country they can think of that starts with that letter. For this project I am using HTML and JavaScript. This project is for my CS 352 class (aka Programming Languages).
