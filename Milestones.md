@@ -1,16 +1,20 @@
+Competed Milestones:
+
+Save input data from user and print it out.
+
+Edit the inputted code to indicate correct answers and incorrect answers.
+
+Allow for more than one round.
+
 Current Milestones:
+Print out unguessed country names.
 
-(4/8) Save input data from user and print it out.
+Implement points system.
 
-(4/12) Edit the inputted code to indicate correct answers and incorrect answers.
+Dark mode toggle.
 
-(4/14) Points system.
+Additional gamemodes.
 
-(4/18) Allow for more than one round.
-
-(4/23) Implement points system that can span over all rounds.
+Accessibility tools.
 
 
-Stretch goals:
-
-Dark mode toggle
