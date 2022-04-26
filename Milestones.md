@@ -6,18 +6,17 @@ Edit the inputted code to indicate correct answers and incorrect answers.
 
 Allow for more than one round.
 
+Print out unguessed country names.
+
+Implement points system.
 
 ***
 
 Current Milestones:
 
-Print out unguessed country names.
-
-Implement points system.
-
 Dark mode toggle.
 
-Additional gamemodes.
+Additional game modes.
 
 Accessibility tools.
 
